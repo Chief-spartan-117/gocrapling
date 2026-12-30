@@ -2,6 +2,15 @@
 
 All notable changes are recorded here. Entries after 0.1.0 are generated from Conventional Commits by release-please; the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.2](https://github.com/Chief-spartan-117/gocrapling/compare/gocrapling-v0.2.1...gocrapling-v0.2.2) (2026-12-30)
+
+
+### Build
+
+* **deps:** Bump github.com/antchfx/htmlquery from 1.3.7 to 1.4.0 ([#25](https://github.com/Chief-spartan-117/gocrapling/issues/25)) ([f8da366](https://github.com/Chief-spartan-117/gocrapling/commit/f8da36656290fa0dbf1d9e9fd863608d465cd2a7))
+* **deps:** Bump github.com/bogdanfinn/fhttp from 0.7.3 to 0.7.4 ([#26](https://github.com/Chief-spartan-117/gocrapling/issues/26)) ([d5c5999](https://github.com/Chief-spartan-117/gocrapling/commit/d5c59998efb46b31d8468e275fb1eb663a06bb8c))
+* **deps:** Bump golang.org/x/net from 0.62.0 to 0.65.0 ([#24](https://github.com/Chief-spartan-117/gocrapling/issues/24)) ([3e878bf](https://github.com/Chief-spartan-117/gocrapling/commit/3e878bf6cfe04c21ff6b87996dd10eb3e751b5bd))
+
 ## [0.2.1](https://github.com/Chief-spartan-117/gocrapling/compare/gocrapling-v0.2.0...gocrapling-v0.2.1) (2026-11-18)
 
 

@@ -9,4 +9,4 @@ from .client import (
 )
 
 __all__ = ["Client", "FetchResult", "CrawlResult", "Captured", "GocraplingError"]
-__version__ = "0.2.1"  # x-release-please-version
+__version__ = "0.2.2"  # x-release-please-version
